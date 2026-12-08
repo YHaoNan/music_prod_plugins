@@ -1,0 +1,23 @@
+# 构建产物
+build/
+out/
+*.clap
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.obj
+
+# IDE / 编辑器
+.vs/
+.vscode/
+*.user
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
+# 测试留下的东西
+*.bmp
+*.log
